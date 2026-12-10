@@ -57,8 +57,8 @@ function getIcon(exp) {
 
 /* ─── Build Card ─── */
 function buildCard(exp, index) {
-  const period   = formatExperiencePeriod(exp.period_start, exp.period_end);
-  const isActive = !exp.period_end;
+  const period   = exp.period_display || formatExperiencePeriod(exp.period_start, exp.period_end);
+  const isActive = exp.is_current ?? (!exp.period_end && Boolean(exp.period_start));
   const icon     = getIcon(exp);
   const skills   = (exp.skills || [])
     .map(s => `<span class="exp-badge">${s}</span>`).join('');
@@ -76,7 +76,7 @@ function buildCard(exp, index) {
       <div class="exp-card__body">
         <h3 class="exp-card__pos">${exp.position}</h3>
         <p class="exp-card__org">${exp.organization_full || exp.organization}</p>
-        <span class="exp-card__loc">${ICONS.mappin} ${exp.location}</span>
+        ${exp.location ? `<span class="exp-card__loc">${ICONS.mappin} ${exp.location}</span>` : ''}
         <p class="exp-card__desc">${exp.description}</p>
       </div>
       <div class="exp-card__skills">${skills}</div>

@@ -145,7 +145,7 @@ rielz-code/
 │   └── contact.css
 │
 ├── public/
-│   └── CV_ATS_A.CHOIRIL ANWAR EL-A.R.pdf
+│   └── CV_A.CHOIRIL ANWAR EL-A R.pdf
 │
 └── .github/
     └── workflows/

@@ -2,28 +2,29 @@
   "name": {
     "full": "A. Choiril Anwar El-Asfihani Risydan",
     "short": "Riel",
-    "display": "Hello, I'am Riel",
+    "display": "Hello, I'm Riel",
     "display_profil": "Riel",
     "avatar": "/assets/images/profile/avatar.png"
   },
   "title": [
-    "Frontend Developer",
-    "UI/UX Designer",
     "Web Developer",
+    "UI/UX Designer",
+    "Machine Learning Enthusiast",
     "Informatics Student"
   ],
-  "bio": "Mahasiswa Teknik Informatika di Universitas Trunojoyo Madura yang passionate dalam membangun pengalaman web yang modern, interaktif, dan berdampak. Menggabungkan seni desain dengan logika pengembangan untuk menciptakan produk digital yang tidak hanya fungsional, tetapi juga memukau secara visual.",
-  "bio_short": "Code. Break. Fix. Learn. Repeat.",
-  "location": "Bangkalan, Madura, East Java — Indonesia",
+  "bio": "Mahasiswa Teknik Informatika Universitas Trunojoyo Madura yang fokus pada pengembangan web, UI/UX, dan machine learning. Berpengalaman magang sebagai web developer, memimpin kepanitiaan sekitar 30 anggota, serta membangun aplikasi dari analisis hingga deployment.",
+  "bio_short": "Web Developer | UI/UX | Machine Learning",
+  "location": "Bangkalan, Jawa Timur, Indonesia",
   "university": "Universitas Trunojoyo Madura",
   "major": "Teknik Informatika",
+  "education_focus": "Fokus Studi: Rekayasa Perangkat Lunak dan Kecerdasan Komputasional",
   "student_id": "240411100098",
   "year": "2024",
   "email": "achoirilanwar01@gmail.com",
   "social": {
-    "github":    "https://github.com/zeovarince",
+    "github": "https://github.com/zeovarince",
     "instagram": "https://instagram.com/2ez4rielz"
   },
-  "cv": "/public/CV_ATS_A.CHOIRIL ANWAR EL-A.R.pdf",
+  "cv": "/public/CV_A.CHOIRIL ANWAR EL-A R.pdf",
   "avatar": "/assets/images/profile/avatar.png"
 }

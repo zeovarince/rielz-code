@@ -1,59 +1,93 @@
 [
   {
     "id": 1,
+    "organization": "Papua Future Project",
+    "organization_full": "Papua Future Project - Divisi Web Development",
+    "position": "Web Developer (Internship)",
+    "period_display": "Okt - Des",
+    "period_start": null,
+    "period_end": null,
+    "location": null,
+    "type": "professional",
+    "description": "Membangun website resmi Papua Future Project dari awal karena sebelumnya belum memiliki website. Mengerjakan pengembangan dari perancangan halaman dan tampilan hingga website siap digunakan.",
+    "skills": ["Web Development", "UI/UX"]
+  },
+  {
+    "id": 2,
+    "organization": "Garuda Spark Innovation Hub",
+    "organization_full": "Garuda Spark Innovation Hub (KOMDIGI)",
+    "position": "Fasilitator explorAItion Mini Hackathon (Batch 4 dan 5)",
+    "period_display": "Batch 4 dan 5",
+    "period_start": null,
+    "period_end": null,
+    "location": null,
+    "type": "volunteer",
+    "description": "Memandu pendampingan peserta hackathon agar berjalan lancar, partisipatif, dan tetap fokus pada tujuan tim. Membantu peserta mengatasi kendala saat membangun produk digital tanpa mengambil alih atau memihak keputusan tim.",
+    "skills": ["Mentoring", "Communication", "Problem Solving"]
+  },
+  {
+    "id": 3,
     "organization": "UKMFT-ITC",
-    "organization_full": "Unit Kegiatan Mahasiswa Fakultas Teknik — Information Technology Center",
-    "logo": "/assets/images/organizations/ukmft-itc.png",
+    "organization_full": "UKMFT-ITC, Universitas Trunojoyo Madura",
     "position": "Ketua Pelaksana Diklat Anggota Muda (INFINITE)",
-    "period": "2026",
+    "period_display": "Mei - Okt 2026",
     "period_start": "2026-05",
     "period_end": "2026-10",
     "location": "Universitas Trunojoyo Madura",
     "type": "organizational",
-    "description": "Memimpin pelaksanaan program kaderisasi anggota muda INFINITE, mengoordinasikan seluruh panitia, menyusun timeline kegiatan, serta memastikan acara berjalan sesuai rencana dari tahap persiapan hingga evaluasi akhir.",
-    "skills": [
-      "Leadership",
-      "Project Management",
-      "Communication",
-      "Event Management"
-    ]
+    "description": "Memimpin dan mengoordinasikan seluruh divisi panitia beranggotakan sekitar 30 orang dalam program kaderisasi INFINITE 2025, dari perencanaan hingga evaluasi. Merancang kegiatan untuk memperkuat nilai organisasi, meningkatkan kapasitas akademik, dan membangun ikatan kekeluargaan anggota muda.",
+    "skills": ["Leadership", "Project Management", "Communication", "Event Management"]
   },
   {
-    "id": 2,
-    "organization": "UKMFT-ITC",
-    "organization_full": "Unit Kegiatan Mahasiswa Fakultas Teknik — Information Technology Center",
-    "logo": "/assets/images/organizations/ukmft-itc.png",
-    "position": "Sekretaris Divisi Pengkaderan",
-    "period": "2025",
-    "period_start": "2025-02",
-    "period_end": "2025-12",
-    "location": "Universitas Trunojoyo Madura",
-    "type": "organizational",
-    "description": "Mengelola administrasi divisi pengkaderan, notulensi rapat, serta membantu koordinasi program kerja pengkaderan organisasi.",
-    "skills": [
-      "Administration",
-      "Documentation",
-      "Teamwork",
-      "Communication"
-    ]
-  },
-  {
-    "id": 3,
+    "id": 4,
     "organization": "KOALISI",
-    "organization_full": "Komunitas Linux Siber Teknologi Informasi",
-    "logo": "/assets/images/organizations/koalisi.png",
+    "organization_full": "KOALISI (Komunitas Cyber & Teknologi Informasi), UTM",
     "position": "Sekretaris Badan Pengurus Harian",
-    "period": "2026 – Sekarang",
+    "period_display": "Jan 2026 - Sekarang",
     "period_start": "2026-01",
     "period_end": null,
     "location": "Universitas Trunojoyo Madura",
     "type": "organizational",
-    "description": "Bertanggung jawab terhadap administrasi organisasi komunitas Linux dan siber, pengarsipan dokumen resmi, notulensi rapat BPH, serta membantu koordinasi antar pengurus dalam pelaksanaan program kerja.",
-    "skills": [
-      "Administration",
-      "Documentation",
-      "Teknologi",
-      "Organization"
-    ]
+    "description": "Mengelola administrasi, pengarsipan dokumen resmi, dan laporan kegiatan rutin komunitas. Mengoordinasikan komunikasi internal antar pengurus untuk mendukung agenda operasional dan program kerja tahunan.",
+    "skills": ["Administration", "Documentation", "Communication", "Reporting"]
+  },
+  {
+    "id": 5,
+    "organization": "UKMFT-ITC",
+    "organization_full": "UKMFT-ITC, Universitas Trunojoyo Madura",
+    "position": "Sekretaris Divisi Pengkaderan",
+    "period_display": "Feb - Des 2025",
+    "period_start": "2025-02",
+    "period_end": "2025-12",
+    "location": "Universitas Trunojoyo Madura",
+    "type": "organizational",
+    "description": "Mengelola administrasi divisi pengkaderan, termasuk notulensi rapat, timeline agenda, dan pengarsipan dokumen divisi secara rutin.",
+    "skills": ["Administration", "Documentation", "Timeline Planning", "Communication"]
+  },
+  {
+    "id": 6,
+    "organization": "UKMFT-ITC",
+    "organization_full": "UKMFT-ITC, Universitas Trunojoyo Madura",
+    "position": "Penanggung Jawab Makrab UKMFT-ITC",
+    "period_display": "2025",
+    "period_start": "2025",
+    "period_end": "2025",
+    "location": "Universitas Trunojoyo Madura",
+    "type": "organizational",
+    "description": "Merancang konsep, mengelola logistik, dan mengeksekusi acara Malam Keakraban agar berjalan lancar, interaktif, dan sesuai target acara.",
+    "skills": ["Event Management", "Logistics", "Coordination"]
+  },
+  {
+    "id": 7,
+    "organization": "UKMFT-ITC",
+    "organization_full": "UKMFT-ITC, Universitas Trunojoyo Madura",
+    "position": "Sekretaris Pelaksana Kongres UKMFT-ITC",
+    "period_display": "Mar - Des 2025",
+    "period_start": "2025-03",
+    "period_end": "2025-12",
+    "location": "Universitas Trunojoyo Madura",
+    "type": "organizational",
+    "description": "Menangani legalitas, korespondensi resmi, dan pencatatan keputusan strategis selama Kongres tingkat fakultas.",
+    "skills": ["Administration", "Legal Documentation", "Formal Correspondence"]
   }
 ]

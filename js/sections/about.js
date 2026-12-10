@@ -55,6 +55,7 @@ function buildAboutHTML(profile) {
   const location  = profile.location || '';
   const university= profile.university || '';
   const major     = profile.major || '';
+  const educationFocus = profile.education_focus || '';
   const avatarUrl = profile.profil || '/assets/images/profile/profil.png';
   const titles    = profile.title || [];
   const igHandle  = (social.instagram || '')
@@ -80,6 +81,7 @@ function buildAboutHTML(profile) {
     location   && `<div class="about-meta__row">${ICONS.mappin}<span>${location}</span></div>`,
     university && `<div class="about-meta__row">${ICONS.graduation}<span>${university}</span></div>`,
     major      && `<div class="about-meta__row">${ICONS.graduation}<span>${major}</span></div>`,
+    educationFocus && `<div class="about-meta__row">${ICONS.graduation}<span>${educationFocus}</span></div>`,
   ].filter(Boolean).join('');
 
   /* Title tags */

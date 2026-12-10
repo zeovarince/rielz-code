@@ -28,5 +28,35 @@
     "image": "./assets/images/certificates/ukmftitc.pdf",
     "category": "Organization",
     "featured": true
+  },
+  {
+    "id": 4,
+    "title": "Juara Harapan II - Sharia Finance Competition 2026",
+    "issuer": "HIMA Ekonomi Islam FEB Universitas Airlangga",
+    "date": "2026-11",
+    "credential_url": "./assets/images/certificates/A.Choiril Anwar EL-Asfihani Risydan.pdf",
+    "image": "./assets/images/certificates/A.Choiril Anwar EL-Asfihani Risydan.pdf",
+    "category": "Awards",
+    "featured": true
+  },
+  {
+    "id": 5,
+    "title": "Juara 1 The Best Digital Product",
+    "issuer": "explorAItion Mini Hackathon Batch 2 - Garuda Spark Innovation Hub (KOMDIGI) bersama Ngalup.co",
+    "date": "2026-09",
+    "credential_url": "./assets/images/certificates/exploration.pdf",
+    "image": "./assets/images/certificates/exploration.pdf",
+    "category": "Awards",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "title": "Product Builder - explorAItion Product Accelerator",
+    "issuer": "Garuda Spark Innovation Hub (KOMDIGI)",
+    "date": "2026-11",
+    "credential_url": "./assets/images/certificates/productbuilder.pdf",
+    "image": "./assets/images/certificates/productbuilder.pdf",
+    "category": "Program",
+    "featured": true
   }
 ]
