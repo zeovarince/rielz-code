@@ -293,20 +293,18 @@
     border-bottom: none;
   }
 
-  /* Cert widget mobile: bergeser di kanan dock utama */
+  /* Widget halaman sekunder ditumpuk di atas dock utama agar selalu terlihat. */
   #cert-dock-widget {
-    right: auto;
     top: auto;
-    bottom: 1.25rem;
-    /* posisi dock utama: left 50%, lebar kira-kira 7*2.4rem + padding ≈ 20rem */
-    /* kita taruh cert widget mepet di kanan dock utama */
-    left: calc(50% + var(--mobile-dock-half, 10rem) + 0.5rem);
-    transform: none;
+    right: auto;
+    bottom: calc(1.25rem + var(--mobile-dock-height, 19.2rem) + 0.75rem);
+    left: 50%;
+    transform: translateX(-50%);
     animation-name: certWidgetInMobile;
   }
   @keyframes certWidgetInMobile {
-    from { opacity: 0; transform: translateY(12px); }
-    to   { opacity: 1; transform: translateY(0); }
+    from { opacity: 0; transform: translateX(-50%) translateY(12px); }
+    to   { opacity: 1; transform: translateX(-50%) translateY(0); }
   }
 
   .cert-dock-widget-list {

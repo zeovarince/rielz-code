@@ -70,16 +70,22 @@ const ICONS = {
     <polyline points="9 14.2 12 22 15 14.2"/>
     <polyline points="9.6 14.6 12 17 14.4 14.6"/>
   </svg>`,
+  gallery: `<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+    fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="2"/>
+    <circle cx="9" cy="9" r="2"/>
+    <path d="m21 15-5-5L5 21"/>
+  </svg>`,
 };
 
 /* ─────────────────────────────────────────────
    BUILD HTML — Dock utama (scroll nav)
 ───────────────────────────────────────────── */
-function buildDockHTML(navItems, isCertificatesPage) {
+function buildDockHTML(navItems, isStandalonePage) {
   const items = navItems.map((item) => {
     const icon = ICONS[item.icon] || ICONS.home;
-    const href = isCertificatesPage ? `./index.html#${item.id}` : null;
-    if (isCertificatesPage) {
+    const href = isStandalonePage ? `./index.html#${item.id}` : null;
+    if (isStandalonePage) {
       return `
         <li>
           <a
@@ -118,22 +124,32 @@ function buildDockHTML(navItems, isCertificatesPage) {
    Panel sendiri di bawah dock utama,
    hanya satu tombol → navigasi ke certificates.html
 ───────────────────────────────────────────── */
-function buildCertDockHTML(isActive) {
+function buildPortfolioPagesDockHTML(activePage) {
+  const pages = [
+    { id: 'certificates', label: 'Certificates', href: './certificates.html', icon: ICONS.award },
+    { id: 'gallery', label: 'Gallery', href: './gallery.html', icon: ICONS.gallery },
+  ];
+
   return `
-    <nav id="cert-dock-widget" aria-label="Halaman Sertifikat">
+    <nav id="cert-dock-widget" aria-label="Halaman portofolio">
       <ul class="cert-dock-widget-list">
-        <li>
-          <a
-            href="./certificates.html"
-            class="cert-dock-widget-btn ${isActive ? 'cert-dock-widget-btn--active' : ''}"
-            aria-label="Certificates"
-            title="Certificates"
-            ${isActive ? 'aria-current="page"' : ''}
-          >
-            <span class="dock-icon">${ICONS.award}</span>
-            <span class="dock-tooltip">Certificates</span>
-          </a>
-        </li>
+        ${pages.map(page => {
+          const isActive = page.id === activePage;
+          return `
+            <li>
+              <a
+                href="${page.href}"
+                class="cert-dock-widget-btn ${isActive ? 'cert-dock-widget-btn--active' : ''}"
+                aria-label="${page.label}"
+                title="${page.label}"
+                ${isActive ? 'aria-current="page"' : ''}
+              >
+                <span class="dock-icon">${page.icon}</span>
+                <span class="dock-tooltip">${page.label}</span>
+              </a>
+            </li>
+          `;
+        }).join('')}
       </ul>
     </nav>
   `;
@@ -173,11 +189,11 @@ function initActiveObserver(navItems) {
 /* ─────────────────────────────────────────────
    CLICK → SMOOTH SCROLL
 ───────────────────────────────────────────── */
-function initClickHandlers(isCertificatesPage) {
+function initClickHandlers(isStandalonePage) {
   document.querySelectorAll('.dock-item').forEach((btn) => {
     btn.addEventListener('click', () => {
-      if (isCertificatesPage) {
-        window.location.href = `./index.html#${btn.dataset.target}`;
+      if (isStandalonePage) {
+        window.location.href = btn.getAttribute('href') || `./index.html#${btn.dataset.target}`;
         return;
       }
 
@@ -203,16 +219,20 @@ export function initNavbar(config) {
   const navItems = config?.nav || [];
   if (!navItems.length) return;
 
-  const isCertificatesPage = /(^|\/)certificates\.html$/i.test(window.location.pathname);
+  const path = window.location.pathname;
+  const isGalleryPage = /(^|\/)gallery\.html$/i.test(path);
+  const isCertificatesPage = /(^|\/)certificates\.html$/i.test(path);
+  const isStandalonePage = isGalleryPage || isCertificatesPage;
+  const activePage = isGalleryPage ? 'gallery' : isCertificatesPage ? 'certificates' : '';
 
   // Dock utama
-  dock.innerHTML = buildDockHTML(navItems, isCertificatesPage);
+  dock.innerHTML = buildDockHTML(navItems, isStandalonePage);
 
-  // Dock Certificates — sisipkan setelah #floating-dock di DOM
-  const certWidget = document.createElement('div');
-  certWidget.innerHTML = buildCertDockHTML(isCertificatesPage);
-  dock.parentNode.insertBefore(certWidget.firstElementChild, dock.nextSibling);
+  // Dock halaman sekunder — Sertifikat dan Gallery
+  const pagesWidget = document.createElement('div');
+  pagesWidget.innerHTML = buildPortfolioPagesDockHTML(activePage);
+  dock.parentNode.insertBefore(pagesWidget.firstElementChild, dock.nextSibling);
 
   initActiveObserver(navItems);
-  initClickHandlers(isCertificatesPage);
+  initClickHandlers(isStandalonePage);
 }
