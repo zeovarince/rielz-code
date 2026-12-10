@@ -1,7 +1,7 @@
 {
   "site": {
     "title": "A. CHOIRIL ANWAR EL-ASFIHANI RISYDAN",
-    "description": "Mahasiswa Teknik Informatika yang fokus pada pengembangan web, UI/UX, dan machine learning.",
+    "description": "Mahasiswa Teknik Informatika yang fokus pada pengembangan web dan UI/UX.",
     "og_image": "/assets/images/avatar.png",
     "favicon": "/assets/icons/favicon.png",
     "lang": "id"
@@ -26,7 +26,7 @@
     { "name": "GitHub", "icon": "devicon-github-original", "color": "#FFFFFF" },
     { "name": "Jupyter", "icon": "devicon-jupyter-plain", "color": "#F37626" }
   ],
-  "scroll_velocity_text": "WEB DEVELOPMENT - UI/UX - MACHINE LEARNING -",
+  "scroll_velocity_text": "WEB DEVELOPMENT - UI/UX DESIGN -",
   "nav": [
     { "id": "home", "label": "Home", "icon": "home" },
     { "id": "about", "label": "About", "icon": "user" },

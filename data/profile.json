@@ -9,11 +9,10 @@
   "title": [
     "Web Developer",
     "UI/UX Designer",
-    "Machine Learning Enthusiast",
     "Informatics Student"
   ],
-  "bio": "Mahasiswa Teknik Informatika Universitas Trunojoyo Madura yang fokus pada pengembangan web, UI/UX, dan machine learning. Berpengalaman magang sebagai web developer, memimpin kepanitiaan sekitar 30 anggota, serta membangun aplikasi dari analisis hingga deployment.",
-  "bio_short": "Web Developer | UI/UX | Machine Learning",
+  "bio": "Mahasiswa Teknik Informatika Universitas Trunojoyo Madura yang fokus pada pengembangan web dan UI/UX. Berpengalaman magang sebagai web developer, memimpin kepanitiaan sekitar 30 anggota, serta membangun aplikasi dari analisis hingga deployment.",
+  "bio_short": "Web Developer | UI/UX Designer",
   "location": "Bangkalan, Jawa Timur, Indonesia",
   "university": "Universitas Trunojoyo Madura",
   "major": "Teknik Informatika",

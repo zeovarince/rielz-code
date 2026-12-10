@@ -27,7 +27,7 @@
     "thumbnail": "/assets/images/projects/silent.png",
     "images": [],
     "tech": ["Python", "FastAPI", "scikit-learn", "LightGBM", "Next.js", "Docker"],
-    "category": "Machine Learning / Web",
+    "category": "Audio Classification / Web",
     "status": "completed",
     "featured": true,
     "order": 2
@@ -42,7 +42,7 @@
     "thumbnail": "/assets/images/projects/messyshoe.png",
     "images": [],
     "tech": ["Python", "YOLOv8", "scikit-learn"],
-    "category": "Computer Vision / Machine Learning",
+    "category": "Computer Vision",
     "status": "completed",
     "featured": true,
     "order": 3
